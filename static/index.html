@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tela Studio</title>
-  <link rel="stylesheet" href="/static/app.css?v=2">
+  <link rel="stylesheet" href="/static/app.css?v=5">
 </head>
 <body>
   <header class="top">
@@ -17,6 +17,7 @@
       <div class="modes" role="tablist" aria-label="Mode">
         <button type="button" class="mode is-on" data-mode="still" aria-selected="true">Still</button>
         <button type="button" class="mode" data-mode="reference" aria-selected="false">Reference</button>
+        <button type="button" class="mode" data-mode="compose" aria-selected="false">Compose</button>
         <button type="button" class="mode" data-mode="video" aria-selected="false">Video</button>
         <button type="button" class="mode" data-mode="swap" aria-selected="false">Swap</button>
       </div>
@@ -24,7 +25,10 @@
 
       <form id="form">
         <label class="field">
-          <span>Prompt</span>
+          <span class="prompt-label">
+            Prompt
+            <button id="prompt-pick" type="button" class="ghost">Prompt library</button>
+          </span>
           <textarea id="prompt" name="prompt" rows="7" required maxlength="4000" placeholder="A quiet portrait in late afternoon light."></textarea>
         </label>
         <div id="uploads"></div>
@@ -41,6 +45,17 @@
         <p id="form-error" class="form-error" hidden></p>
         <button id="submit" class="submit" type="submit">Generate still</button>
       </form>
+      <dialog id="prompt-dialog" class="prompt-dialog">
+        <form method="dialog">
+          <header>
+            <strong>Prompt library</strong>
+            <button type="button" id="prompt-close" class="ghost">Close</button>
+          </header>
+          <input id="prompt-search" type="search" placeholder="Search saved prompts" autocomplete="off">
+          <p id="prompt-set-note" class="hint"></p>
+          <div id="prompt-results" class="prompt-results"></div>
+        </form>
+      </dialog>
 
       <ol id="queue" class="queue" aria-label="Queue"></ol>
     </section>
@@ -56,6 +71,6 @@
       <div id="strip" class="strip" hidden></div>
     </section>
   </main>
-  <script src="/static/app.js?v=2"></script>
+  <script src="/static/app.js?v=15"></script>
 </body>
 </html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tela Admin</title>
+  <link rel="stylesheet" href="/archive.css?v=2">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">Tela Admin</div>
+    <div id="status" class="health">Loading…</div>
+  </header>
+  <nav class="tabs" aria-label="Admin sections">
+    <button type="button" class="tab is-on" data-panel="studio">Studio</button>
+    <button type="button" class="tab" data-panel="archive">Archive</button>
+    <button type="button" class="tab" data-panel="loras">LoRA sets</button>
+    <button type="button" class="tab" data-panel="prompts">Prompts</button>
+  </nav>
+  <main>
+    <section id="panel-studio" class="panel is-on">
+      <p class="hint">Start or stop Tela Studio on port 8780. Stop the studio before archiving jobs. Archive stays on 8781.</p>
+      <div class="studio-actions">
+        <button id="studio-start" type="button">Start studio</button>
+        <button id="studio-stop" type="button" class="danger">Stop studio</button>
+      </div>
+      <p id="studio-message" role="status"></p>
+    </section>
+
+    <section id="panel-archive" class="panel" hidden>
+      <div class="bar">
+        <label for="directory">Archive folder</label>
+        <input id="directory" type="text" spellcheck="false" autocomplete="off" placeholder="E:\Tela archive">
+        <p class="hint">A dated copy of jobs.json is saved in this folder first. Selected jobs are then moved here and removed from the studio list. Stop the studio before archiving.</p>
+      </div>
+      <div class="toolbar">
+        <label class="check"><input id="all" type="checkbox"> All</label>
+        <span id="summary">Nothing selected</span>
+        <button id="go" type="button" disabled>Archive selected</button>
+      </div>
+      <p id="message" role="status"></p>
+      <section id="grid" class="grid"></section>
+    </section>
+
+    <section id="panel-loras" class="panel" hidden>
+      <p class="hint">Choose which LoRAs appear in the studio dropdowns. Pick the active set used by the studio. Changes apply without restarting the studio.</p>
+      <label class="inline">
+        <span>Active set for studio</span>
+        <select id="lora-active-set"></select>
+      </label>
+      <div id="lora-sets" class="lora-sets"></div>
+      <button id="lora-save" type="button">Save LoRA visibility</button>
+      <p id="lora-message" role="status"></p>
+    </section>
+
+    <section id="panel-prompts" class="panel" hidden>
+      <p class="hint">Finished renders land in the inbox. Keep them with a title and note for the studio prompt picker, or delete them.</p>
+      <h2>Inbox</h2>
+      <p id="inbox-empty" class="empty" hidden>No new finished jobs.</p>
+      <div id="inbox" class="prompt-list"></div>
+      <h2>Library</h2>
+      <p id="library-empty" class="empty" hidden>No saved prompts yet.</p>
+      <div id="library" class="prompt-list"></div>
+      <p id="prompt-message" role="status"></p>
+    </section>
+  </main>
+  <script src="/archive.js?v=5"></script>
+</body>
+</html>

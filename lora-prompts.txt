@@ -1,0 +1,333 @@
+TELA STUDIO LORA PROMPTS
+Copy one block at a time. Leave the headings on their own lines.
+
+Use one LoRA at first, at the strength shown. You can stack up to three when they share a mode.
+Video and Swap: about 5 seconds is the easiest test.
+
+HOW PICTURES ARE NAMED
+Reference image = <Picture 1>
+Video Opening frame = <Picture 1>
+Video Closing frame, if you add one = <Picture 2>
+Swap character image = <Picture 1>
+Swap phone clip = <Video 1>
+Swap soundtrack = <Audio 1>
+
+Keep the person's face, hair, and body from the photo. Use the prompt for the action or the new scene.
+
+Video length numbers, used in the opening line:
+3 seconds = 3.04
+5 seconds = 5.17
+10 seconds = 10.13
+15 seconds = 15.08
+
+The video prompts below use 5.17. Change that number if you pick another length.
+
+
+================================================================================
+VIDEO
+Put the photo in Opening frame. It is <Picture 1>.
+================================================================================
+
+--------------------------------------------------------------------------------
+HMNSFW AIO V2.5
+Mode: Video
+Strength: 0.7
+Trigger: hmmotion
+Use this or V2, not both.
+--------------------------------------------------------------------------------
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description:
+[Shot 1] Begin from <Picture 1>. hmmotion, the same woman keeps the face, hair, and body in that picture. She is on a bed in warm daylight. Her hips rock slowly and one hand rests on her thigh. Handheld phone camera, natural skin, one continuous shot.
+
+overall_soundscape:
+Quiet room tone and soft bedding movement.
+
+non_diegetic_music:
+N/A
+
+--------------------------------------------------------------------------------
+HMNSFW AIO V2
+Mode: Video
+Strength: 0.5
+Trigger: hmmotion
+Use this or V2.5, not both.
+--------------------------------------------------------------------------------
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description:
+[Shot 1] Begin from <Picture 1>. hmmotion, the same woman keeps the face, hair, and body in that picture. She is on a bed in warm daylight. Her hips rock slowly and one hand rests on her thigh. Handheld phone camera, natural skin, one continuous shot.
+
+overall_soundscape:
+Quiet room tone and soft bedding movement.
+
+non_diegetic_music:
+N/A
+
+--------------------------------------------------------------------------------
+Fingering
+Mode: Video
+Strength: 0.8
+Trigger: none
+--------------------------------------------------------------------------------
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description:
+[Shot 1] Begin from <Picture 1>. The same woman keeps the face, hair, and body in that picture. She lies on her back, knees apart, and slowly fingers her pussy. Her other hand stays on her stomach. Soft bedroom light, one continuous shot.
+
+overall_soundscape:
+Quiet room tone and soft breath.
+
+non_diegetic_music:
+N/A
+
+--------------------------------------------------------------------------------
+Missionary
+Mode: Video
+Strength: 0.6
+Trigger: missionary_renderoverse
+--------------------------------------------------------------------------------
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description:
+[Shot 1] Begin from <Picture 1>. missionary_renderoverse, the woman keeps the face, hair, and body in that picture. A man is between her legs in missionary, with slow steady thrusts. Her hands rest on his back. Side view, warm lamp light, one continuous shot.
+
+overall_soundscape:
+Quiet bedroom room tone and soft movement.
+
+non_diegetic_music:
+N/A
+
+--------------------------------------------------------------------------------
+HMPussy V2
+Mode: Video
+Strength: 1.0
+Words: Pussy, vagina, anus
+The photo supplies the person. The words shape the anatomy.
+Stacks with HMBreasts V2.
+--------------------------------------------------------------------------------
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description:
+[Shot 1] Begin from <Picture 1>. The same woman keeps the face and hair in that picture. Close view of her pussy and vagina, natural skin, soft daylight. She shifts her hips slightly. One continuous shot.
+
+overall_soundscape:
+Quiet room tone.
+
+non_diegetic_music:
+N/A
+
+--------------------------------------------------------------------------------
+HMBreasts V2
+Mode: Video
+Strength: 1.0
+Trigger: HMBreasts
+Spell areoles.
+Size words: tiny, small, medium, large, very large. Medium is the weakest.
+Shape words: natural, perky, round, perfectly shaped, saggy, hanging, pressed together.
+Stacks with HMPussy V2.
+--------------------------------------------------------------------------------
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description:
+[Shot 1] Begin from <Picture 1>. HMBreasts, the same woman keeps the face and hair in that picture. Large, natural breasts, medium sized brown areoles and erect nipples. She sits on a bed and lifts her chest toward the camera. Soft window light, one continuous shot.
+
+overall_soundscape:
+Quiet room tone.
+
+non_diegetic_music:
+N/A
+
+--------------------------------------------------------------------------------
+NSFW Unlocked V3
+Mode: Video
+Strength: 0.5
+Trigger: none
+Say the clothing state in plain words.
+--------------------------------------------------------------------------------
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description:
+[Shot 1] Begin from <Picture 1>. The same woman keeps the face, hair, and body in that picture. She is completely unclothed, topless, with bare breasts. She turns slowly toward the camera in a bedroom. Flat daylight, phone footage, one continuous shot.
+
+overall_soundscape:
+Quiet room tone.
+
+non_diegetic_music:
+N/A
+
+--------------------------------------------------------------------------------
+Irrumatio
+Mode: Video
+Strength: 0.8
+Trigger: 1rrum4t10
+Video only. About 0.7 to 1.0.
+--------------------------------------------------------------------------------
+For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
+
+integrated_multimodal_description:
+[Shot 1] Begin from <Picture 1>. 1rrum4t10, the woman keeps the face and hair in that picture. She is on her knees and a man stands in front of her, her mouth on his cock, slow steady motion. Bedroom light, close handheld shot, one continuous shot.
+
+overall_soundscape:
+Close breath and quiet room tone.
+
+non_diegetic_music:
+N/A
+
+--------------------------------------------------------------------------------
+CLOSING FRAME
+If you also set a Closing frame, add this line under the first line.
+Picture 2 is the closing frame. Change 5.17 if the length is not 5 seconds.
+Then begin the shot aligned with Picture 1 and end it aligned with Picture 2.
+--------------------------------------------------------------------------------
+How the reference pictures align with the target video — <Picture 1> (from [Shot 1]) aligns with the 0.00-second mark of the target video; <Picture 2> (from [Shot 1]) aligns with the 5.17-second mark of the target video.
+
+
+================================================================================
+REFERENCE
+Put the photo in Reference image. It is <Picture 1>.
+Say what to keep from it, then the new pose or scene.
+These same LoRAs also work on Still and Compose.
+On Compose, the reference is Picture 1 and each character is Picture 2, Picture 3, and so on.
+================================================================================
+
+--------------------------------------------------------------------------------
+Real Pussy v2
+Mode: Reference, Still, Compose
+Strength: 1.0
+Trigger: none
+--------------------------------------------------------------------------------
+The woman from <Picture 1>, keeping her face, hair, and body. She is seated with her legs apart, a realistic pussy with natural skin texture, soft window light, sharp focus.
+
+--------------------------------------------------------------------------------
+Natural Breasts v3
+Mode: Reference, Still, Compose
+Strength: 1.0
+Trigger: none
+Name the size and shape.
+--------------------------------------------------------------------------------
+The woman from <Picture 1>, keeping her face and hair. Teardrop-shaped breasts with a natural slope, medium size, she faces the camera, soft daylight, realistic skin.
+
+--------------------------------------------------------------------------------
+Artistic Solo Anatomy v0.2
+Mode: Reference, Still, Compose
+Strength: 0.9
+Trigger: none
+Pulls toward anime and painterly skin.
+--------------------------------------------------------------------------------
+The woman from <Picture 1>, keeping her face. Painterly anime illustration, full figure, clear anatomy, soft studio light, plain background.
+
+--------------------------------------------------------------------------------
+Nude Selfie v11
+Mode: Reference, Still, Compose
+Strength: 0.7
+Trigger: none
+Can overpower the prompt. Lower the strength if the pose collapses.
+--------------------------------------------------------------------------------
+The woman from <Picture 1>, keeping her face and hair. A nude selfie in a bathroom mirror, phone held at chest height, natural skin, overhead room light.
+
+
+================================================================================
+STILL
+No photo required. For a photo, use Reference and the prompts above.
+================================================================================
+
+--------------------------------------------------------------------------------
+Real Pussy v2
+Mode: Still
+Strength: 1.0
+Trigger: none
+--------------------------------------------------------------------------------
+A seated woman, legs apart, realistic pussy with natural skin texture, soft window light, sharp focus.
+
+--------------------------------------------------------------------------------
+Natural Breasts v3
+Mode: Still
+Strength: 1.0
+Trigger: none
+--------------------------------------------------------------------------------
+A woman facing the camera, teardrop-shaped breasts with a natural slope, medium size, soft daylight, realistic skin.
+
+--------------------------------------------------------------------------------
+Artistic Solo Anatomy v0.2
+Mode: Still
+Strength: 0.9
+Trigger: none
+--------------------------------------------------------------------------------
+Painterly anime illustration of one woman, full figure, clear anatomy, soft studio light, plain background.
+
+--------------------------------------------------------------------------------
+Nude Selfie v11
+Mode: Still
+Strength: 0.7
+Trigger: none
+--------------------------------------------------------------------------------
+A nude selfie of a woman in a bathroom mirror, phone held at chest height, natural skin, overhead room light.
+
+
+================================================================================
+SWAP
+Pika Flex is always on. It has no trigger word.
+Leave the extra LoRA on None.
+Character image = <Picture 1>
+Phone clip = <Video 1>
+The studio covers the guide face and adds the gray-patch line itself.
+================================================================================
+
+--------------------------------------------------------------------------------
+Pika Flex
+Mode: Swap
+Strength: 1.0, always applied
+Trigger: none
+--------------------------------------------------------------------------------
+subject_definitions:
+<Subject 1> is the person in <Picture 1>. Keep their face, hair, and appearance. The background of <Picture 1> is not used.
+<Video 1> is the motion and camera reference.
+<Audio 1> is the original soundtrack of <Video 1>.
+
+summary:
+[video editing + character replacement] Replace the person in <Video 1> with <Subject 1>. Transfer the pose, body motion, lip-sync timing, and camera movement from <Video 1>. Keep the setting of <Video 1>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - keep the face, hair, and appearance from <Picture 1>.
+<Video 1>: reference - transfer only the motion, posture, lip-sync timing, camera movement, and setting. Do not retain the original person.
+<Audio 1>: fully_copy - keep the original soundtrack.
+
+detailed_description:
+[Shot 1] <Subject 1> performs the same movements and expressions as the person in <Video 1>, in the same place, with the same camera. One person only. The face stays the face from <Picture 1> in every frame. Mouth movement follows <Audio 1>.
+
+overall_soundscape:
+The original soundtrack of <Audio 1>.
+
+non_diegetic_music:
+N/A
+
+--------------------------------------------------------------------------------
+Ref2V turbo 4-step
+Mode: Swap
+Strength: 1.0
+Trigger: none
+Uses the same prompt as Pika Flex.
+It replaces Pika and runs 4 steps. On this card it can run out of memory, so leave it off unless you are testing speed.
+--------------------------------------------------------------------------------
+subject_definitions:
+<Subject 1> is the person in <Picture 1>. Keep their face, hair, and appearance. The background of <Picture 1> is not used.
+<Video 1> is the motion and camera reference.
+<Audio 1> is the original soundtrack of <Video 1>.
+
+summary:
+[video editing + character replacement] Replace the person in <Video 1> with <Subject 1>. Transfer the pose, body motion, lip-sync timing, and camera movement from <Video 1>. Keep the setting of <Video 1>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - keep the face, hair, and appearance from <Picture 1>.
+<Video 1>: reference - transfer only the motion, posture, lip-sync timing, camera movement, and setting. Do not retain the original person.
+<Audio 1>: fully_copy - keep the original soundtrack.
+
+detailed_description:
+[Shot 1] <Subject 1> performs the same movements and expressions as the person in <Video 1>, in the same place, with the same camera. One person only. The face stays the face from <Picture 1> in every frame. Mouth movement follows <Audio 1>.
+
+overall_soundscape:
+The original soundtrack of <Audio 1>.
+
+non_diegetic_music:
+N/A

@@ -151,7 +151,7 @@ textarea:focus, select:focus, input:focus {
 
 .queue li {
   display: grid;
-  grid-template-columns: 10px 1fr auto;
+  grid-template-columns: 10px 1fr auto auto;
   gap: 8px;
   align-items: baseline;
   padding: 8px 4px;
@@ -178,6 +178,104 @@ textarea:focus, select:focus, input:focus {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.queue .cancel {
+  border: 0;
+  border-radius: 6px;
+  padding: 2px 8px;
+  background: transparent;
+  color: var(--danger);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.queue .cancel:hover { background: rgba(224, 122, 100, 0.12); }
+
+.dot.cancelled { background: var(--faint); }
+
+.prompt-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+button.ghost {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 2px 10px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: none;
+  letter-spacing: normal;
+  cursor: pointer;
+}
+
+.prompt-dialog {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0;
+  background: var(--panel);
+  color: var(--text);
+  width: min(560px, 92vw);
+  max-height: 80vh;
+}
+
+.prompt-dialog form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+}
+
+.prompt-dialog header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.prompt-dialog input[type="search"] {
+  width: 100%;
+}
+
+.prompt-results {
+  display: grid;
+  gap: 8px;
+  overflow: auto;
+  max-height: 50vh;
+}
+
+.prompt-result {
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.prompt-result:hover { border-color: var(--accent); }
+
+.prompt-result strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.prompt-result span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.prompt-result p {
+  margin: 6px 0 0;
+  color: var(--faint);
+  font-size: 12px;
+  white-space: pre-wrap;
+  max-height: 72px;
+  overflow: hidden;
 }
 
 .stage {
@@ -224,11 +322,50 @@ textarea:focus, select:focus, input:focus {
 
 .uploads input[type="file"] { padding: 8px; }
 
+.uploads p.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
 .uploads .row {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
 }
+
+.lora-list, .character-list { display: flex; flex-direction: column; gap: 10px; }
+
+.lora-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: end;
+}
+
+.lora-row .hint { grid-column: 1 / -1; }
+
+.character-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: end;
+}
+
+.uploads button.add,
+.uploads button.remove {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  border-radius: 999px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.uploads button.add { align-self: flex-start; }
+
+.uploads button:disabled { opacity: 0.45; cursor: not-allowed; }
 
 .empty, .stage-status {
   margin: 0;

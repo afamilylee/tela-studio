@@ -1,0 +1,12 @@
+---
+description: Use the saved Civitai API token for downloads the user asks for
+alwaysApply: true
+---
+
+# Civitai API token
+
+The user gave permission to reuse their Civitai API token. It is stored in `.env` as `CIVITAI_API_TOKEN`. That file is gitignored.
+
+- Use the token when the user asks to download or install a Civitai file.
+- Read it from `.env` at request time. Do not copy it into source, commits, logs, or chat replies.
+- Do not print the token, include it in command output, or repeat it back to the user.
